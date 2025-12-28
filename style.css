@@ -1,0 +1,104 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  font-family: 'Segoe UI', sans-serif;
+  background: #f4f6f9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+.pricing-table{
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  max-width: 1000px;
+  width: 100%;
+}
+
+.plan{
+  background: #fff;
+  border-radius: 10px;
+  padding: 2rem;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  flex: 1;
+  min-width: 250px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.plan:hover{
+  transform: translateY(-8px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+.plan.popular{
+  border: 3px solid #002aff;
+  position: relative;
+}
+
+.plan.popular::before{
+  content: "Most Popular";
+  position: absolute;
+  top: -12px;
+  right: 20px;
+  background: #002aff;
+  color: #ffffff;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 0.8rem;
+}
+
+.plan h2{
+  text-decoration: underline;
+}
+
+.plan #h1{
+  color: rgb(0, 223, 0);
+}
+
+.plan #h2{
+  color: rgb(0, 68, 255);
+}
+
+.plan #h3{
+    color: red;
+}
+
+.price{
+  font-size: 2rem;
+  margin: 1rem 0;
+  color: #333;
+}
+
+ul{
+  list-style: none;
+  margin: 1rem 0;
+}
+
+ul li{
+  margin: 0.5rem 0;
+  color: #555;
+}
+
+button{
+  background: #2575fc;
+  color: #fff;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+button:hover{
+  background: #1a5ed9;
+}
